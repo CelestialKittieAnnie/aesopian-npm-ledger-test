@@ -1,0 +1,29 @@
+.profile-card {
+  background: #18131f;         /* dark parchment for scheming courts */
+  border: 2px solid goldenrod; /* realm border */
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+  text-align: left;
+}
+
+.profile-card--featured {
+  border-color: gold;
+  box-shadow: 0 0 24px rgba(255, 215, 0, 0.5);
+  transform: translateY(-2px);
+}
+
+.badge-wrapper {
+  background: linear-gradient(90deg, #b45309, #991b1b, #b45309);
+  color: #fef08a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border: 1px solid #fef08a;
+  box-shadow: 0 0 12px rgba(180, 83, 9, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+  display: inline-block;
+}
